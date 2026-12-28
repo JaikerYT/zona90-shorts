@@ -1,6 +1,6 @@
 {
  "ok": false,
  "error": "Faltan estos secretos en GitHub: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN",
- "intento": 1,
- "fecha": "2026-12-27T21:27:41+00:00"
+ "intento": 2,
+ "fecha": "2026-12-28T08:45:25+00:00"
 }
