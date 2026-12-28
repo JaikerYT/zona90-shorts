@@ -1,6 +1,7 @@
 {
- "ok": false,
- "error": "Faltan estos secretos en GitHub: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN",
- "intento": 2,
- "fecha": "2026-12-28T08:45:25+00:00"
+ "avisos": [],
+ "ok": true,
+ "mensaje": "Claves correctas: canal ZONA 90 ESP",
+ "intento": 3,
+ "fecha": "2026-12-28T08:48:21+00:00"
 }
