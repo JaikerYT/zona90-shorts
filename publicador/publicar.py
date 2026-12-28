@@ -74,7 +74,8 @@ class YouTube:
         datos = video.read_bytes()
         h, _ = self.llama("POST", "/upload/youtube/v3/videos", meta,
                           {"X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(datos))},
-                          uploadType="resumable", part="snippet,status")
+                          uploadType="resumable", part="snippet,status",
+                          notifySubscribers="true" if p.get("avisar", True) else "false")
         return json.loads(http("PUT", h["Location"], datos, {"Content-Type": "video/mp4"}, 600)[1])["id"]
 
 

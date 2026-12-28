@@ -1,0 +1,12 @@
+{
+ "titulo": "PRUEBA ZONA 90",
+ "descripcion": "Vídeo de prueba. Se borrará en breve.",
+ "idioma": "es",
+ "privacidad": "public",
+ "avisar": false,
+ "video": "2026-12-27/ZONA90_Premier_resumen_J17_2026-12-27.mp4",
+ "miniatura": "2026-12-27/ZONA90_Premier_resumen_J17_2026-12-27_miniatura.jpg",
+ "comentario": "Comentario de prueba",
+ "caduca": "2026-12-28T10:00:00+00:00",
+ "intento": 1
+}
